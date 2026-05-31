@@ -1,0 +1,16 @@
+{
+  "QPushButton": [
+    {
+      "name": "pushButton",
+      "icon": "../Qss/icons/icons/feather/search.png"
+    },
+    {
+      "name": "pushButton_2",
+      "icon": "../Qss/icons/icons/feather/bell.png"
+    },
+    {
+      "name": "pushButton_3",
+      "icon": "../Qss/icons/icons/feather/settings.png"
+    }
+  ]
+}

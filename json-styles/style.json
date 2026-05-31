@@ -1,0 +1,29 @@
+{
+    "ShowLogs": true,
+    "QtBinding": "PySide6",
+    "CheckForMissingicons": true,
+    "LiveCompileQss": true,
+    "QMainWindow": {
+        "title": "ums"
+    },
+    "QSettings": {
+        "AppSettings": {
+            "OrginizationName": "go.ug",
+            "ApplicationName": "ums",
+            "OrginizationDormain": "ums.org"
+        },
+        "ThemeSettings": {
+            "QtDesignerIconsColor": "#36454F",
+            "CustomThemes": [
+                {
+                    "Background-color": "#ffffff",
+                    "Text-color": "#1e1e1e",
+                    "Accent-color": "#ffff00",
+                    "Icons-color": "#ffff00",
+                    "Theme-name": "Default-theme",
+                    "Default-Theme": true
+                }
+            ]
+        }
+    }
+}

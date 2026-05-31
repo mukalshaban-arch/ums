@@ -1,0 +1,20 @@
+{
+  "QPushButton": [
+    {
+      "name": "pushButton",
+      "icon": "../Qss/icons/icons/material_design/electric_bolt.png"
+    },
+    {
+      "name": "pushButton_2",
+      "icon": "../Qss/icons/icons/material_design/water.png"
+    },
+    {
+      "name": "pushButton_3",
+      "icon": "../Qss/icons/icons/material_design/phone.png"
+    },
+    {
+      "name": "pushButton_4",
+      "icon": "../Qss/icons/icons/font_awesome/solid/money-bill-1-wave.png"
+    }
+  ]
+}
