@@ -25,7 +25,7 @@ class Ui_CustomMainWindow(object):
     def setupUi(self, CustomMainWindow):
         if not CustomMainWindow.objectName():
             CustomMainWindow.setObjectName(u"CustomMainWindow")
-        CustomMainWindow.resize(798, 600)
+        CustomMainWindow.resize(638, 436)
         self.centralwidget = QWidget(CustomMainWindow)
         self.centralwidget.setObjectName(u"centralwidget")
         self.horizontalLayout = QHBoxLayout(self.centralwidget)

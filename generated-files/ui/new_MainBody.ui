@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>663</width>
-    <height>494</height>
+    <width>988</width>
+    <height>625</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -77,14 +77,117 @@
         </layout>
        </widget>
       </item>
+      <item>
+       <widget class="QCustomHorizontalSeparator" name="customHorizontalSeparator" />
+      </item>
      </layout>
     </widget>
    </item>
    <item>
-    <widget class="QWidget" name="widget_2" native="true" />
+    <widget class="QWidget" name="widget_2" native="true">
+     <layout class="QVBoxLayout" name="verticalLayout_3">
+      <item>
+       <widget class="QLabel" name="label_2">
+        <property name="text">
+         <string>Sample Graphs</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QScrollArea" name="scrollArea">
+        <property name="widgetResizable">
+         <bool>true</bool>
+        </property>
+        <widget class="QWidget" name="scrollAreaWidgetContents">
+         <property name="geometry">
+          <rect>
+           <x>0</x>
+           <y>0</y>
+           <width>950</width>
+           <height>422</height>
+          </rect>
+         </property>
+         <widget class="QCustomRoundProgressBar" name="customRoundProgressBar">
+          <property name="geometry">
+           <rect>
+            <x>80</x>
+            <y>60</y>
+            <width>160</width>
+            <height>160</height>
+           </rect>
+          </property>
+         </widget>
+         <widget class="QCustomRoundProgressBar" name="customRoundProgressBar_2">
+          <property name="geometry">
+           <rect>
+            <x>340</x>
+            <y>70</y>
+            <width>160</width>
+            <height>160</height>
+           </rect>
+          </property>
+         </widget>
+         <widget class="QCustomRoundProgressBar" name="customRoundProgressBar_3">
+          <property name="geometry">
+           <rect>
+            <x>610</x>
+            <y>70</y>
+            <width>160</width>
+            <height>160</height>
+           </rect>
+          </property>
+         </widget>
+         <widget class="QLabel" name="label_3">
+          <property name="geometry">
+           <rect>
+            <x>140</x>
+            <y>260</y>
+            <width>49</width>
+            <height>16</height>
+           </rect>
+          </property>
+          <property name="text">
+           <string>TextLabel</string>
+          </property>
+         </widget>
+         <widget class="QLabel" name="label_4">
+          <property name="geometry">
+           <rect>
+            <x>400</x>
+            <y>260</y>
+            <width>49</width>
+            <height>16</height>
+           </rect>
+          </property>
+          <property name="text">
+           <string>TextLabel</string>
+          </property>
+         </widget>
+         <widget class="QLabel" name="label_5">
+          <property name="geometry">
+           <rect>
+            <x>660</x>
+            <y>260</y>
+            <width>49</width>
+            <height>16</height>
+           </rect>
+          </property>
+          <property name="text">
+           <string>TextLabel</string>
+          </property>
+         </widget>
+        </widget>
+       </widget>
+      </item>
+     </layout>
+    </widget>
    </item>
    <item>
-    <widget class="QWidget" name="widget_3" native="true" />
+    <widget class="QWidget" name="widget_3" native="true">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+    </widget>
    </item>
    <item>
     <widget class="QWidget" name="widget_4" native="true" />
@@ -92,6 +195,16 @@
   </layout>
  </widget>
  <customwidgets>
+  <customwidget>
+   <class>QCustomHorizontalSeparator</class>
+   <extends>QWidget</extends>
+   <header>Custom_Widgets.QCustomHorizontalSeparator</header>
+  </customwidget>
+  <customwidget>
+   <class>QCustomRoundProgressBar</class>
+   <extends>QWidget</extends>
+   <header>Custom_Widgets.QCustomProgressBars</header>
+  </customwidget>
   <customwidget>
    <class>QCustomComponent</class>
    <extends>QWidget</extends>

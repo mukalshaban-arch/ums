@@ -1,0 +1,140 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ui version="4.0">
+ <class>CustomComponent</class>
+ <widget class="QCustomComponent" name="CustomComponent">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>400</width>
+    <height>556</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>CustomComponent</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QCustomSidebar" name="leftSidebar">
+     <property name="enabled">
+      <bool>true</bool>
+     </property>
+     <property name="defaultWidth" stdset="0">
+      <string>225</string>
+     </property>
+     <property name="expandedWidth" stdset="0">
+      <string>225</string>
+     </property>
+     <layout class="QVBoxLayout" name="verticalLayout_2">
+      <item>
+       <widget class="QWidget" name="widget" native="true">
+        <layout class="QHBoxLayout" name="horizontalLayout">
+         <item>
+          <widget class="QCustomSidebarButton" name="customSidebarButton">
+           <property name="text">
+            <string>Menu</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item>
+       <widget class="QScrollArea" name="scrollArea">
+        <property name="widgetResizable">
+         <bool>true</bool>
+        </property>
+        <widget class="QWidget" name="scrollAreaWidgetContents">
+         <property name="geometry">
+          <rect>
+           <x>0</x>
+           <y>0</y>
+           <width>205</width>
+           <height>488</height>
+          </rect>
+         </property>
+         <layout class="QVBoxLayout" name="verticalLayout_3">
+          <item>
+           <widget class="QWidget" name="widget_2" native="true">
+            <layout class="QVBoxLayout" name="verticalLayout_4">
+             <item>
+              <widget class="QCustomSidebarButton" name="customSidebarButton_2">
+               <property name="labelText" stdset="0">
+                <string>Home</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QCustomSidebarButton" name="customSidebarButton_3">
+               <property name="labelText" stdset="0">
+                <string>Messages</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QCustomSidebarButton" name="customSidebarButton_4">
+               <property name="labelText" stdset="0">
+                <string>Integration</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QCustomSidebarButton" name="customSidebarButton_5">
+               <property name="labelText" stdset="0">
+                <string>Reports</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QWidget" name="widget_3" native="true">
+            <layout class="QVBoxLayout" name="verticalLayout_5">
+             <item>
+              <widget class="QCustomSidebarButton" name="customSidebarButton_6">
+               <property name="labelText" stdset="0">
+                <string>Contact IT</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QCustomSidebarButton" name="customSidebarButton_7">
+               <property name="labelText" stdset="0">
+                <string>Explore</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>QCustomSidebar</class>
+   <extends>QWidget</extends>
+   <header>Custom_Widgets.QCustomSidebar</header>
+   <container>1</container>
+  </customwidget>
+  <customwidget>
+   <class>QCustomSidebarButton</class>
+   <extends>QPushButton</extends>
+   <header>Custom_Widgets.QCustomSidebarButton</header>
+  </customwidget>
+  <customwidget>
+   <class>QCustomComponent</class>
+   <extends>QWidget</extends>
+   <header>Custom_Widgets.QCustomComponent</header>
+   <container>1</container>
+  </customwidget>
+ <customwidget><class>QPushButton</class><extends>QPushButton</extends><header location="global">Custom_Widgets.Theme.h</header><container>1</container></customwidget><customwidget><class>QLabel</class><extends>QLabel</extends><header location="global">Custom_Widgets.Theme.h</header><container>1</container></customwidget></customwidgets>
+ <connections />
+</ui>
